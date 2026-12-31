@@ -4,7 +4,9 @@
     "taxonId": "47157",
     "placeId": "7085",
     "omitObservationsByUsers": "cfs-nfrc",
-    "baselineCompletionDate": "2024-01-01"
+    "baselineCompletionDate": "2024-01-01",
+    "newAdditionsEnabled": true,
+    "taxonChangesEnabled": true
   },
   "taxonChanges": {
     "enabled": true
